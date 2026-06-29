@@ -76,7 +76,7 @@
 <br>
 
 ## 🪴 Практика и стажировка
-[<img src="/certificate.png" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/German-D/German-D/main/certificate_auto.png)
+[<img src="/certificate.png" width="280px" hspace="10px" alt="Сертификат об окончании стажировки»">](https://raw.githubusercontent.com/AnastasiaRudachinskaya/AnastasiaRudachinskaya/refs/heads/main/certificate.png)
 
 
 <br>
